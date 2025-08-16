@@ -1,0 +1,71 @@
+À ok 👍 để mình giải thích đơn giản và dễ hiểu nhất cho bạn về **Nợ (Debit) và Có (Credit)** trong kế toán (Finance) nhé:
+
+---
+
+## 📌 1. Khái niệm cơ bản
+
+* **Nợ (Debit)** và **Có (Credit)** là **hai mặt đối ứng** trong một bút toán kế toán.
+* Mỗi giao dịch luôn phải có **ít nhất 1 bên Nợ và 1 bên Có**, và **tổng số tiền Nợ = tổng số tiền Có** (nguyên tắc cân đối kép).
+
+---
+
+## 📌 2. Cách hiểu dễ nhớ
+
+* **Tài sản (Asset)**: Tăng ghi **Nợ**, giảm ghi **Có**.
+* **Nợ phải trả (Liability)** và **Vốn chủ sở hữu (Equity)**: Tăng ghi **Có**, giảm ghi **Nợ**.
+* **Doanh thu (Revenue)**: Tăng ghi **Có**, giảm ghi **Nợ**.
+* **Chi phí (Expense)**: Tăng ghi **Nợ**, giảm ghi **Có**.
+
+👉 Cách nhớ nhanh:
+
+* **Nợ = Tài sản + Chi phí (những gì công ty nhận được hoặc bỏ ra)**
+* **Có = Nguồn vốn + Doanh thu (nguồn hình thành, những gì công ty phải trả hoặc thu vào)**
+
+---
+
+## 📌 3. Ví dụ theo chu trình SO (Sales Order)
+
+### 🔹 Khi giao hàng (Packing slip):
+
+* Công ty mất hàng trong kho → giảm tài sản kho (**Có: Inventory**)
+* Công ty ghi nhận chi phí giá vốn → tăng chi phí (**Nợ: COGS**)
+
+📒 Bút toán:
+
+* **Nợ: COGS (Chi phí bán hàng)**
+* **Có: Inventory (Hàng tồn kho)**
+
+---
+
+### 🔹 Khi xuất hóa đơn (Invoice):
+
+* Công ty có quyền thu tiền khách → tăng tài sản **(Nợ: Accounts Receivable)**
+* Công ty ghi nhận doanh thu → tăng doanh thu **(Có: Revenue)**
+
+📒 Bút toán:
+
+* **Nợ: AR (Công nợ khách hàng)**
+* **Có: Revenue (Doanh thu bán hàng)**
+
+---
+
+### 🔹 Khi khách hàng thanh toán:
+
+* Công ty nhận tiền vào ngân hàng → tăng tài sản **(Nợ: Bank)**
+* Công ty giảm công nợ khách hàng → giảm tài sản **(Có: Accounts Receivable)**
+
+📒 Bút toán:
+
+* **Nợ: Bank**
+* **Có: AR**
+
+---
+
+✅ Tóm lại:
+
+* **Nợ = Những gì công ty nhận được, chi ra, hoặc tăng thêm tài sản/chi phí**.
+* **Có = Những gì công ty ghi nhận là nguồn vốn, doanh thu, hoặc giảm tài sản/chi phí**.
+
+---
+
+👉 Bạn có muốn mình vẽ **một sơ đồ minh họa (Debit ở bên trái, Credit ở bên phải)** để bạn nhìn phát hiểu luôn không?
